@@ -1,6 +1,3 @@
-Claro! Você quis dizer **“gere o código”**. 😎
-
-```markdown
 # 👋 Olá! Eu sou Miguel
 
 💻 Estou aprendendo e explorando o mundo da programação.
@@ -31,7 +28,3 @@ Continuar aprendendo programação e desenvolver cada vez mais meus conhecimento
 ---
 
 ⭐ Obrigado por visitar meu perfil!
-```
-
-É só copiar esse código e colocar no **README.md** do seu repositório de perfil do GitHub.
-
